@@ -1,0 +1,9 @@
+version=1.0.0
+exe=https://raw.githubusercontent.com/subisubi99/Jejari-releases/main/files/Jejari-1.0.0.exe
+sha256=eaf1b3d3e166ece956fd33f6f2fdd2f6ae9e05a3ad4c5dfce8cd7d45e06b3b7b
+notes:
+- 새 버전이 나오면 알려 주고, 누르면 알아서 바뀌어요
+- 창을 아무 데나 끌어서 옮길 수 있어요
+- 배율이 다른 모니터로도 창이 부드럽게 돌아가요
+- 바탕 화면 보기(윈도우+D)를 한 뒤에도 창들이 제자리로 올라와요
+- 관리자 권한으로 켠 창도 옮길 수 있어요 (설정에서 켜기)
