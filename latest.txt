@@ -1,5 +1,6 @@
-version=1.0.1
-exe=https://raw.githubusercontent.com/subisubi99/Jejari-releases/main/files/Jejari-1.0.1.exe
-sha256=da4997a86b6d5aa1711d4992066563836c639d239e73768bd4a6ce954a8e75ca
+version=1.0.3
+exe=https://raw.githubusercontent.com/subisubi99/Jejari-releases/main/files/Jejari-1.0.3.exe
+sha256=e26f1a8f0dbc544bfc06c97ca283428488ec0fa707bb1f3eb960d903e3db625a
 notes:
-- 설정 창 제목 옆에 지금 쓰는 버전이 보여요
+- 배율이 다른 모니터로 돌아갈 때 끝에 깜빡이던 것을 고쳤어요
+- 바탕 화면 보기(윈도우+D) 뒤에 되돌리면 창들이 쓰던 순서 그대로 겹쳐요
