@@ -3,7 +3,7 @@
 늘 쓰는 창 배치를 저장해 두고, 누르면 그대로 돌아오게 하는 윈도우용 작은 프로그램이에요.
 설치 없이 파일 하나로 돌아요. (윈도우 10 1703 이상)
 
-**[내려받기 (Jejari.zip)](https://raw.githubusercontent.com/subisubi99/Jejari-releases/main/Jejari.zip)** · 버전 1.0.0
+**[내려받기 (Jejari.zip)](https://raw.githubusercontent.com/subisubi99/Jejari-releases/main/Jejari.zip)** · 버전 1.0.1
 
 압축을 풀고 `Jejari.exe`를 켜면 트레이에 떠요. 처음 켤 때 "Windows의 PC 보호" 창이 뜨면 "추가 정보" → "실행"을 눌러 주세요.
 다음부터는 새 버전이 나오면 프로그램이 알려 줘요.
@@ -13,6 +13,9 @@
 - 인터넷에는 새 버전을 확인하고 받을 때만 접속해요. 설정에서 끌 수 있어요.
 - 창 배치와 설정은 PC 안(`%APPDATA%\WindowPlaceKeeper`)에만 저장해요.
 - 받은 파일은 올린 것과 같은지 확인한 다음에만 바꿔요.
+
+## 1.0.1
+- 설정 창 제목 옆에 지금 쓰는 버전이 보여요
 
 ## 1.0.0
 - 새 버전이 나오면 알려 주고, 누르면 알아서 바뀌어요
