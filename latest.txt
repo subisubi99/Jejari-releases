@@ -1,6 +1,6 @@
-version=1.0.3
-exe=https://raw.githubusercontent.com/subisubi99/Jejari-releases/main/files/Jejari-1.0.3.exe
-sha256=e26f1a8f0dbc544bfc06c97ca283428488ec0fa707bb1f3eb960d903e3db625a
+version=1.0.4
+exe=https://raw.githubusercontent.com/subisubi99/Jejari-releases/main/files/Jejari-1.0.4.exe
+sha256=f3f36c2c7fcf13df8dc1cf4010804dac0e8792366e00ce7ccbb7a300c2fd0518
 notes:
-- 배율이 다른 모니터로 돌아갈 때 끝에 깜빡이던 것을 고쳤어요
-- 바탕 화면 보기(윈도우+D) 뒤에 되돌리면 창들이 쓰던 순서 그대로 겹쳐요
+- PC를 켠 뒤에는 윈도우가 쓰던 창을 다 켤 때까지 기다렸다가 자리를 맞춰요
+- 엣지·크롬 창을 여러 개 쓸 때 서로 자리가 바뀌던 것을 고쳤어요
