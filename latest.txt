@@ -1,6 +1,5 @@
-version=1.0.4
-exe=https://raw.githubusercontent.com/subisubi99/Jejari-releases/main/files/Jejari-1.0.4.exe
-sha256=f3f36c2c7fcf13df8dc1cf4010804dac0e8792366e00ce7ccbb7a300c2fd0518
+version=1.0.5
+exe=https://raw.githubusercontent.com/subisubi99/Jejari-releases/main/files/Jejari-1.0.5.exe
+sha256=cd7c3b115e55fe77e7e53d6693a0721d9037c7e66e30de5fc18bb43dbb0f2e79
 notes:
-- PC를 켠 뒤에는 윈도우가 쓰던 창을 다 켤 때까지 기다렸다가 자리를 맞춰요
-- 엣지·크롬 창을 여러 개 쓸 때 서로 자리가 바뀌던 것을 고쳤어요
+- 프로그램을 업데이트한 뒤에 창을 못 알아보던 것을 고쳤어요 (Q-Dir 등)
